@@ -1,0 +1,64 @@
+Checked axiom dependencies of all 2060 kernel-safe mathematical declarations from own modules.
+Axioms: [propext, Classical.choice, Quot.sound]
+FullQueue.exists_two_seed : Nonempty FullQueue.TwoSeed
+FullQueue.exists_four_seed : Nonempty FullQueue.FourSeed
+FullQueue.finite_treewidth_three_requires_four_queues :
+  ∃ V x G, FullQueue.HasTreewidthAtMost G 3 ∧ ¬FullQueue.HasQueueLayout G 3
+FullQueue.cone_copies_no_layout {S : Type} [Fintype S] (G : SimpleGraph S) (r : ℕ) (hr : 0 < r)
+  (hG : ¬FullQueue.HasQueueLayout G (r - 1)) :
+  ¬FullQueue.HasQueueLayout (FullQueue.coneGraph (FullQueue.Copies G (FullQueue.apexCopyCount r))) r
+FullQueue.NormalizedSample.constructed_seed_core_independence {P C : Type} [Fintype C] {n : ℕ} {H : SimpleGraph (P ⊕ C)}
+  {L : FullQueue.QueueLayout (FullQueue.ParallelGraph H n) 4} (D : FullQueue.NormalizedSample H L) (c₀ : C)
+  (hconn : H.Connected) {depth : ℕ} (K : FullQueue.CoreState 3 H D.publicRoots depth)
+  (hdepth : FullQueue.independenceBaseBudget FullQueue.constructedFourSeed + 3 ≤ depth) (p q : P)
+  (hp : Sum.inl p ∈ K.vertices) (hq : Sum.inl q ∈ K.vertices) (hpq : H.Adj (Sum.inl p) (Sum.inl q)) :
+  D.project (Sum.inl p) ≠ D.project (Sum.inl q)
+FullQueue.finite_treewidth_three_requires_five_queues :
+  ∃ V x G, FullQueue.HasTreewidthAtMost G 3 ∧ ¬FullQueue.HasQueueLayout G 4
+FullQueue.treewidth_queue_lower_bound (k : ℕ) (hk : 3 ≤ k) :
+  ∃ V x G, FullQueue.HasTreewidthAtMost G k ∧ ¬FullQueue.HasQueueLayout G (k + 1)
+structure FullQueue.QueueLayout {V : Type} (G : SimpleGraph V) (q : ℕ) : Type
+number of parameters: 3
+fields:
+  FullQueue.QueueLayout.pos : V → ℕ
+  FullQueue.QueueLayout.pos_injective : Function.Injective self.pos
+  FullQueue.QueueLayout.color : (u v : V) → G.Adj u v → Fin q
+  FullQueue.QueueLayout.color_symm : ∀ (u v : V) (h : G.Adj u v), self.color u v h = self.color v u ⋯
+  FullQueue.QueueLayout.no_nest : ∀ (a b c d : V) (had : G.Adj a d) (hbc : G.Adj b c),
+      self.pos a < self.pos b →
+        self.pos b < self.pos c → self.pos c < self.pos d → self.color a d had ≠ self.color b c hbc
+constructor:
+  FullQueue.QueueLayout.mk {V : Type} {G : SimpleGraph V} {q : ℕ} (pos : V → ℕ) (pos_injective : Function.Injective pos)
+    (color : (u v : V) → G.Adj u v → Fin q) (color_symm : ∀ (u v : V) (h : G.Adj u v), color u v h = color v u ⋯)
+    (no_nest :
+      ∀ (a b c d : V) (had : G.Adj a d) (hbc : G.Adj b c),
+        pos a < pos b → pos b < pos c → pos c < pos d → color a d had ≠ color b c hbc) :
+    FullQueue.QueueLayout G q
+def FullQueue.HasQueueLayout : {V : Type} → SimpleGraph V → ℕ → Prop :=
+fun {V} G q => Nonempty (FullQueue.QueueLayout G q)
+structure FullQueue.TreeDecomposition {V : Type} (G : SimpleGraph V) : Type 1
+number of parameters: 2
+fields:
+  FullQueue.TreeDecomposition.Node : Type
+  FullQueue.TreeDecomposition.nodeFintype : Fintype self.Node
+  FullQueue.TreeDecomposition.tree : SimpleGraph self.Node
+  FullQueue.TreeDecomposition.isTree : self.tree.IsTree
+  FullQueue.TreeDecomposition.bag : self.Node → Finset V
+  FullQueue.TreeDecomposition.vertex_covered : ∀ (v : V), ∃ t, v ∈ self.bag t
+  FullQueue.TreeDecomposition.edge_covered : ∀ {u v : V}, G.Adj u v → ∃ t, u ∈ self.bag t ∧ v ∈ self.bag t
+  FullQueue.TreeDecomposition.running_intersection : ∀ (v : V) (s t : self.Node),
+      v ∈ self.bag s → v ∈ self.bag t → ∃ path, ∀ x ∈ path.support, v ∈ self.bag x
+constructor:
+  FullQueue.TreeDecomposition.mk {V : Type} {G : SimpleGraph V} (Node : Type) (nodeFintype : Fintype Node)
+    (tree : SimpleGraph Node) (isTree : tree.IsTree) (bag : Node → Finset V)
+    (vertex_covered : ∀ (v : V), ∃ t, v ∈ bag t) (edge_covered : ∀ {u v : V}, G.Adj u v → ∃ t, u ∈ bag t ∧ v ∈ bag t)
+    (running_intersection : ∀ (v : V) (s t : Node), v ∈ bag s → v ∈ bag t → ∃ path, ∀ x ∈ path.support, v ∈ bag x) :
+    FullQueue.TreeDecomposition G
+def FullQueue.HasTreewidthAtMost : {V : Type} → SimpleGraph V → ℕ → Prop :=
+fun {V} G k => ∃ D, D.WidthAtMost k
+'FullQueue.exists_four_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullQueue.NormalizedSample.constructed_seed_core_independence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'FullQueue.finite_treewidth_three_requires_five_queues' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FullQueue.treewidth_queue_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

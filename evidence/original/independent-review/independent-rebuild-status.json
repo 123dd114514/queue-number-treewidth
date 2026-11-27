@@ -1,0 +1,1326 @@
+{
+  "status": "passed",
+  "started_epoch": 1794620964.5827997,
+  "modules": {
+    "FullQueue.CliqueHelpers": {
+      "exit_code": 0,
+      "seconds": 6.93,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CliqueHelpers.lean",
+        "-o",
+        "Y:/build/FullQueue/CliqueHelpers.olean"
+      ]
+    },
+    "FullQueue.FiniteRamsey": {
+      "exit_code": 0,
+      "seconds": 14.47,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FiniteRamsey.lean",
+        "-o",
+        "Y:/build/FullQueue/FiniteRamsey.olean"
+      ]
+    },
+    "FullQueue.HomogeneousBlocks": {
+      "exit_code": 0,
+      "seconds": 14.88,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/HomogeneousBlocks.lean",
+        "-o",
+        "Y:/build/FullQueue/HomogeneousBlocks.olean"
+      ]
+    },
+    "FullQueue.OrderedFamilies": {
+      "exit_code": 0,
+      "seconds": 13.55,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/OrderedFamilies.lean",
+        "-o",
+        "Y:/build/FullQueue/OrderedFamilies.olean"
+      ]
+    },
+    "FullQueue.ParallelGraph": {
+      "exit_code": 0,
+      "seconds": 5.64,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ParallelGraph.lean",
+        "-o",
+        "Y:/build/FullQueue/ParallelGraph.olean"
+      ]
+    },
+    "FullQueue.HomogeneousExtraction": {
+      "exit_code": 0,
+      "seconds": 13.68,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/HomogeneousExtraction.lean",
+        "-o",
+        "Y:/build/FullQueue/HomogeneousExtraction.olean"
+      ]
+    },
+    "FullQueue.Reserve": {
+      "exit_code": 0,
+      "seconds": 13.15,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/Reserve.lean",
+        "-o",
+        "Y:/build/FullQueue/Reserve.olean"
+      ]
+    },
+    "FullQueue.ParentTree": {
+      "exit_code": 0,
+      "seconds": 13.32,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ParentTree.lean",
+        "-o",
+        "Y:/build/FullQueue/ParentTree.olean"
+      ]
+    },
+    "FullQueue.ThreeTwoColours": {
+      "exit_code": 0,
+      "seconds": 13.29,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ThreeTwoColours.lean",
+        "-o",
+        "Y:/build/FullQueue/ThreeTwoColours.olean"
+      ]
+    },
+    "FullQueue.ExtensionRule": {
+      "exit_code": 0,
+      "seconds": 13.75,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ExtensionRule.lean",
+        "-o",
+        "Y:/build/FullQueue/ExtensionRule.olean"
+      ]
+    },
+    "FullQueue.OccurrencePaths": {
+      "exit_code": 0,
+      "seconds": 13.8,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/OccurrencePaths.lean",
+        "-o",
+        "Y:/build/FullQueue/OccurrencePaths.olean"
+      ]
+    },
+    "FullQueue.TreeDecomposition": {
+      "exit_code": 0,
+      "seconds": 7.16,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TreeDecomposition.lean",
+        "-o",
+        "Y:/build/FullQueue/TreeDecomposition.olean"
+      ]
+    },
+    "FullQueue.ReserveRelabel": {
+      "exit_code": 0,
+      "seconds": 13.44,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ReserveRelabel.lean",
+        "-o",
+        "Y:/build/FullQueue/ReserveRelabel.olean"
+      ]
+    },
+    "QueueAudit.IntervalChain": {
+      "exit_code": 0,
+      "seconds": 2.7,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/IntervalChain.lean",
+        "-o",
+        "Y:/build/QueueAudit/IntervalChain.olean"
+      ]
+    },
+    "FullQueue.BoundedFiveChain": {
+      "exit_code": 0,
+      "seconds": 1.72,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/BoundedFiveChain.lean",
+        "-o",
+        "Y:/build/FullQueue/BoundedFiveChain.olean"
+      ]
+    },
+    "FullQueue.StrongReserve": {
+      "exit_code": 0,
+      "seconds": 13.68,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/StrongReserve.lean",
+        "-o",
+        "Y:/build/FullQueue/StrongReserve.olean"
+      ]
+    },
+    "FullQueue.RootedFrame": {
+      "exit_code": 0,
+      "seconds": 14.04,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/RootedFrame.lean",
+        "-o",
+        "Y:/build/FullQueue/RootedFrame.olean"
+      ]
+    },
+    "FullQueue.RankedCopies": {
+      "exit_code": 0,
+      "seconds": 13.76,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/RankedCopies.lean",
+        "-o",
+        "Y:/build/FullQueue/RankedCopies.olean"
+      ]
+    },
+    "FullQueue.StrongReserveRelabel": {
+      "exit_code": 0,
+      "seconds": 13.94,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/StrongReserveRelabel.lean",
+        "-o",
+        "Y:/build/FullQueue/StrongReserveRelabel.olean"
+      ]
+    },
+    "FullQueue.FrameCliqueSupport": {
+      "exit_code": 0,
+      "seconds": 14.78,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FrameCliqueSupport.lean",
+        "-o",
+        "Y:/build/FullQueue/FrameCliqueSupport.olean"
+      ]
+    },
+    "FullQueue.FrameDecomposition": {
+      "exit_code": 0,
+      "seconds": 17.19,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FrameDecomposition.lean",
+        "-o",
+        "Y:/build/FullQueue/FrameDecomposition.olean"
+      ]
+    },
+    "FullQueue.FrameExtension": {
+      "exit_code": 0,
+      "seconds": 18.7,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FrameExtension.lean",
+        "-o",
+        "Y:/build/FullQueue/FrameExtension.olean"
+      ]
+    },
+    "FullQueue.FrameRelabel": {
+      "exit_code": 0,
+      "seconds": 16.97,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FrameRelabel.lean",
+        "-o",
+        "Y:/build/FullQueue/FrameRelabel.olean"
+      ]
+    },
+    "FullQueue.FrameSaturation": {
+      "exit_code": 0,
+      "seconds": 14.68,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FrameSaturation.lean",
+        "-o",
+        "Y:/build/FullQueue/FrameSaturation.olean"
+      ]
+    },
+    "FullQueue.ConeFrame": {
+      "exit_code": 0,
+      "seconds": 18.42,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ConeFrame.lean",
+        "-o",
+        "Y:/build/FullQueue/ConeFrame.olean"
+      ]
+    },
+    "FullQueue.ParallelFrame": {
+      "exit_code": 0,
+      "seconds": 16.3,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ParallelFrame.lean",
+        "-o",
+        "Y:/build/FullQueue/ParallelFrame.olean"
+      ]
+    },
+    "FullQueue.PartialRealization": {
+      "exit_code": 0,
+      "seconds": 13.96,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PartialRealization.lean",
+        "-o",
+        "Y:/build/FullQueue/PartialRealization.olean"
+      ]
+    },
+    "FullQueue.ParentDecomposition": {
+      "exit_code": 0,
+      "seconds": 13.91,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ParentDecomposition.lean",
+        "-o",
+        "Y:/build/FullQueue/ParentDecomposition.olean"
+      ]
+    },
+    "FullQueue.PrivateAnchor": {
+      "exit_code": 0,
+      "seconds": 13.16,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateAnchor.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateAnchor.olean"
+      ]
+    },
+    "FullQueue.InitialRealization": {
+      "exit_code": 0,
+      "seconds": 14.11,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/InitialRealization.lean",
+        "-o",
+        "Y:/build/FullQueue/InitialRealization.olean"
+      ]
+    },
+    "FullQueue.Realization": {
+      "exit_code": 0,
+      "seconds": 14.56,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/Realization.lean",
+        "-o",
+        "Y:/build/FullQueue/Realization.olean"
+      ]
+    },
+    "FullQueue.SaturatedExpansion": {
+      "exit_code": 0,
+      "seconds": 13.62,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/SaturatedExpansion.lean",
+        "-o",
+        "Y:/build/FullQueue/SaturatedExpansion.olean"
+      ]
+    },
+    "FullQueue.CopiesFrameTwo": {
+      "exit_code": 0,
+      "seconds": 13.79,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CopiesFrameTwo.lean",
+        "-o",
+        "Y:/build/FullQueue/CopiesFrameTwo.olean"
+      ]
+    },
+    "FullQueue.ParentFamily": {
+      "exit_code": 0,
+      "seconds": 13.39,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ParentFamily.lean",
+        "-o",
+        "Y:/build/FullQueue/ParentFamily.olean"
+      ]
+    },
+    "QueueAudit.HeavyCells": {
+      "exit_code": 0,
+      "seconds": 0.88,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/HeavyCells.lean",
+        "-o",
+        "Y:/build/QueueAudit/HeavyCells.olean"
+      ]
+    },
+    "QueueAudit.RainbowInsertion": {
+      "exit_code": 0,
+      "seconds": 0.9,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/RainbowInsertion.lean",
+        "-o",
+        "Y:/build/QueueAudit/RainbowInsertion.olean"
+      ]
+    },
+    "FullQueue.CoreState": {
+      "exit_code": 0,
+      "seconds": 13.46,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CoreState.lean",
+        "-o",
+        "Y:/build/FullQueue/CoreState.olean"
+      ]
+    },
+    "QueueAudit.TemplateRealization": {
+      "exit_code": 0,
+      "seconds": 1.22,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/TemplateRealization.lean",
+        "-o",
+        "Y:/build/QueueAudit/TemplateRealization.olean"
+      ]
+    },
+    "QueueAudit.TrackCore": {
+      "exit_code": 0,
+      "seconds": 0.83,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/TrackCore.lean",
+        "-o",
+        "Y:/build/QueueAudit/TrackCore.olean"
+      ]
+    },
+    "QueueAudit.NineNeighbors": {
+      "exit_code": 0,
+      "seconds": 1.09,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit/NineNeighbors.lean",
+        "-o",
+        "Y:/build/QueueAudit/NineNeighbors.olean"
+      ]
+    },
+    "QueueAudit": {
+      "exit_code": 0,
+      "seconds": 1.04,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "QueueAudit.lean",
+        "-o",
+        "Y:/build/QueueAudit.olean"
+      ]
+    },
+    "FullQueue.PrivateTwoContainer": {
+      "exit_code": 0,
+      "seconds": 14.23,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateTwoContainer.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateTwoContainer.olean"
+      ]
+    },
+    "FullQueue.Layout": {
+      "exit_code": 0,
+      "seconds": 13.28,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/Layout.lean",
+        "-o",
+        "Y:/build/FullQueue/Layout.olean"
+      ]
+    },
+    "FullQueue.PrivateThreeStarter": {
+      "exit_code": 0,
+      "seconds": 13.99,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateThreeStarter.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateThreeStarter.olean"
+      ]
+    },
+    "FullQueue.FourSeed": {
+      "exit_code": 0,
+      "seconds": 13.28,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FourSeed.lean",
+        "-o",
+        "Y:/build/FullQueue/FourSeed.olean"
+      ]
+    },
+    "FullQueue.RainbowColoring": {
+      "exit_code": 0,
+      "seconds": 13.47,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/RainbowColoring.lean",
+        "-o",
+        "Y:/build/FullQueue/RainbowColoring.olean"
+      ]
+    },
+    "FullQueue.SampleDirections": {
+      "exit_code": 0,
+      "seconds": 13.55,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/SampleDirections.lean",
+        "-o",
+        "Y:/build/FullQueue/SampleDirections.olean"
+      ]
+    },
+    "FullQueue.TrackLayout": {
+      "exit_code": 0,
+      "seconds": 13.39,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TrackLayout.lean",
+        "-o",
+        "Y:/build/FullQueue/TrackLayout.olean"
+      ]
+    },
+    "FullQueue.FanObstruction": {
+      "exit_code": 0,
+      "seconds": 14.66,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FanObstruction.lean",
+        "-o",
+        "Y:/build/FullQueue/FanObstruction.olean"
+      ]
+    },
+    "FullQueue.CloneObstruction": {
+      "exit_code": 0,
+      "seconds": 13.56,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CloneObstruction.lean",
+        "-o",
+        "Y:/build/FullQueue/CloneObstruction.olean"
+      ]
+    },
+    "FullQueue.NormalizedSample": {
+      "exit_code": 0,
+      "seconds": 14.21,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/NormalizedSample.lean",
+        "-o",
+        "Y:/build/FullQueue/NormalizedSample.olean"
+      ]
+    },
+    "FullQueue.FanFrame": {
+      "exit_code": 0,
+      "seconds": 14.28,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FanFrame.lean",
+        "-o",
+        "Y:/build/FullQueue/FanFrame.olean"
+      ]
+    },
+    "FullQueue.StarTracks": {
+      "exit_code": 0,
+      "seconds": 13.32,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/StarTracks.lean",
+        "-o",
+        "Y:/build/FullQueue/StarTracks.olean"
+      ]
+    },
+    "FullQueue.CellWidth": {
+      "exit_code": 0,
+      "seconds": 13.65,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CellWidth.lean",
+        "-o",
+        "Y:/build/FullQueue/CellWidth.olean"
+      ]
+    },
+    "FullQueue.FanPathWidth": {
+      "exit_code": 0,
+      "seconds": 13.98,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FanPathWidth.lean",
+        "-o",
+        "Y:/build/FullQueue/FanPathWidth.olean"
+      ]
+    },
+    "FullQueue.MatchingWidth": {
+      "exit_code": 0,
+      "seconds": 15.2,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MatchingWidth.lean",
+        "-o",
+        "Y:/build/FullQueue/MatchingWidth.olean"
+      ]
+    },
+    "FullQueue.CloneCoreTwo": {
+      "exit_code": 0,
+      "seconds": 22.53,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CloneCoreTwo.lean",
+        "-o",
+        "Y:/build/FullQueue/CloneCoreTwo.olean"
+      ]
+    },
+    "FullQueue.OrderedChildren": {
+      "exit_code": 0,
+      "seconds": 13.28,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/OrderedChildren.lean",
+        "-o",
+        "Y:/build/FullQueue/OrderedChildren.olean"
+      ]
+    },
+    "FullQueue.CliqueWidth": {
+      "exit_code": 0,
+      "seconds": 13.37,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CliqueWidth.lean",
+        "-o",
+        "Y:/build/FullQueue/CliqueWidth.olean"
+      ]
+    },
+    "FullQueue.CoreTwoConeEmbedding": {
+      "exit_code": 0,
+      "seconds": 13.72,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CoreTwoConeEmbedding.lean",
+        "-o",
+        "Y:/build/FullQueue/CoreTwoConeEmbedding.olean"
+      ]
+    },
+    "FullQueue.Restriction": {
+      "exit_code": 0,
+      "seconds": 13.03,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/Restriction.lean",
+        "-o",
+        "Y:/build/FullQueue/Restriction.olean"
+      ]
+    },
+    "FullQueue.TwoProjectRainbow": {
+      "exit_code": 0,
+      "seconds": 14.09,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoProjectRainbow.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoProjectRainbow.olean"
+      ]
+    },
+    "FullQueue.ThreeTrackCore": {
+      "exit_code": 0,
+      "seconds": 13.34,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ThreeTrackCore.lean",
+        "-o",
+        "Y:/build/FullQueue/ThreeTrackCore.olean"
+      ]
+    },
+    "FullQueue.WeightedChain": {
+      "exit_code": 0,
+      "seconds": 13.04,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/WeightedChain.lean",
+        "-o",
+        "Y:/build/FullQueue/WeightedChain.olean"
+      ]
+    },
+    "FullQueue.IndexedRainbow": {
+      "exit_code": 0,
+      "seconds": 13.78,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/IndexedRainbow.lean",
+        "-o",
+        "Y:/build/FullQueue/IndexedRainbow.olean"
+      ]
+    },
+    "FullQueue.PrivateHeight": {
+      "exit_code": 0,
+      "seconds": 13.03,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateHeight.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateHeight.olean"
+      ]
+    },
+    "FullQueue.ReflectedRainbow": {
+      "exit_code": 0,
+      "seconds": 13.31,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ReflectedRainbow.lean",
+        "-o",
+        "Y:/build/FullQueue/ReflectedRainbow.olean"
+      ]
+    },
+    "FullQueue.FiveProjectCost": {
+      "exit_code": 0,
+      "seconds": 13.34,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FiveProjectCost.lean",
+        "-o",
+        "Y:/build/FullQueue/FiveProjectCost.olean"
+      ]
+    },
+    "FullQueue.DegreeBounds": {
+      "exit_code": 0,
+      "seconds": 13.37,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/DegreeBounds.lean",
+        "-o",
+        "Y:/build/FullQueue/DegreeBounds.olean"
+      ]
+    },
+    "FullQueue.ApexAmplification": {
+      "exit_code": 0,
+      "seconds": 13.57,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ApexAmplification.lean",
+        "-o",
+        "Y:/build/FullQueue/ApexAmplification.olean"
+      ]
+    },
+    "FullQueue.IncidentCost": {
+      "exit_code": 0,
+      "seconds": 14.16,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/IncidentCost.lean",
+        "-o",
+        "Y:/build/FullQueue/IncidentCost.olean"
+      ]
+    },
+    "FullQueue.ProjectBoundary": {
+      "exit_code": 0,
+      "seconds": 14.43,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ProjectBoundary.lean",
+        "-o",
+        "Y:/build/FullQueue/ProjectBoundary.olean"
+      ]
+    },
+    "FullQueue.StayInProject": {
+      "exit_code": 0,
+      "seconds": 13.5,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/StayInProject.lean",
+        "-o",
+        "Y:/build/FullQueue/StayInProject.olean"
+      ]
+    },
+    "FullQueue.StrictCells": {
+      "exit_code": 0,
+      "seconds": 12.24,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/StrictCells.lean",
+        "-o",
+        "Y:/build/FullQueue/StrictCells.olean"
+      ]
+    },
+    "FullQueue.TrackFromWeights": {
+      "exit_code": 0,
+      "seconds": 12.62,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TrackFromWeights.lean",
+        "-o",
+        "Y:/build/FullQueue/TrackFromWeights.olean"
+      ]
+    },
+    "FullQueue.ProjectRule": {
+      "exit_code": 0,
+      "seconds": 11.42,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ProjectRule.lean",
+        "-o",
+        "Y:/build/FullQueue/ProjectRule.olean"
+      ]
+    },
+    "FullQueue.ThirdProjectBarrier": {
+      "exit_code": 0,
+      "seconds": 12.55,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ThirdProjectBarrier.lean",
+        "-o",
+        "Y:/build/FullQueue/ThirdProjectBarrier.olean"
+      ]
+    },
+    "FullQueue.ThreeLayerThird": {
+      "exit_code": 0,
+      "seconds": 12.63,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ThreeLayerThird.lean",
+        "-o",
+        "Y:/build/FullQueue/ThreeLayerThird.olean"
+      ]
+    },
+    "FullQueue.LockedPath": {
+      "exit_code": 0,
+      "seconds": 12.74,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/LockedPath.lean",
+        "-o",
+        "Y:/build/FullQueue/LockedPath.olean"
+      ]
+    },
+    "FullQueue.AnyThirdProject": {
+      "exit_code": 0,
+      "seconds": 12.0,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/AnyThirdProject.lean",
+        "-o",
+        "Y:/build/FullQueue/AnyThirdProject.olean"
+      ]
+    },
+    "FullQueue.FanLock": {
+      "exit_code": 0,
+      "seconds": 11.45,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FanLock.lean",
+        "-o",
+        "Y:/build/FullQueue/FanLock.olean"
+      ]
+    },
+    "FullQueue.MonochromaticK4": {
+      "exit_code": 0,
+      "seconds": 11.37,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MonochromaticK4.lean",
+        "-o",
+        "Y:/build/FullQueue/MonochromaticK4.olean"
+      ]
+    },
+    "FullQueue.TwoQueueIndependence": {
+      "exit_code": 0,
+      "seconds": 9.99,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoQueueIndependence.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoQueueIndependence.olean"
+      ]
+    },
+    "FullQueue.MonochromaticTriangle": {
+      "exit_code": 0,
+      "seconds": 10.23,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MonochromaticTriangle.lean",
+        "-o",
+        "Y:/build/FullQueue/MonochromaticTriangle.olean"
+      ]
+    },
+    "FullQueue.TwoQueueUnit": {
+      "exit_code": 0,
+      "seconds": 10.59,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoQueueUnit.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoQueueUnit.olean"
+      ]
+    },
+    "FullQueue.PrivateRoleFamilies": {
+      "exit_code": 0,
+      "seconds": 10.99,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateRoleFamilies.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateRoleFamilies.olean"
+      ]
+    },
+    "FullQueue.EarlyDiagonal": {
+      "exit_code": 0,
+      "seconds": 20.6,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/EarlyDiagonal.lean",
+        "-o",
+        "Y:/build/FullQueue/EarlyDiagonal.olean"
+      ]
+    },
+    "FullQueue.ThreeLayerTrap": {
+      "exit_code": 0,
+      "seconds": 15.78,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ThreeLayerTrap.lean",
+        "-o",
+        "Y:/build/FullQueue/ThreeLayerTrap.olean"
+      ]
+    },
+    "FullQueue.TwoProjectBag": {
+      "exit_code": 0,
+      "seconds": 14.64,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoProjectBag.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoProjectBag.olean"
+      ]
+    },
+    "FullQueue.EarlyDiagonalRoles": {
+      "exit_code": 0,
+      "seconds": 14.81,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/EarlyDiagonalRoles.lean",
+        "-o",
+        "Y:/build/FullQueue/EarlyDiagonalRoles.olean"
+      ]
+    },
+    "FullQueue.DoubleLayerClosure": {
+      "exit_code": 0,
+      "seconds": 15.57,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/DoubleLayerClosure.lean",
+        "-o",
+        "Y:/build/FullQueue/DoubleLayerClosure.olean"
+      ]
+    },
+    "FullQueue.TwoQueueFrameObstruction": {
+      "exit_code": 0,
+      "seconds": 14.58,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoQueueFrameObstruction.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoQueueFrameObstruction.olean"
+      ]
+    },
+    "FullQueue.TwoProjectRule": {
+      "exit_code": 0,
+      "seconds": 11.22,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoProjectRule.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoProjectRule.olean"
+      ]
+    },
+    "FullQueue.TwoSeed": {
+      "exit_code": 0,
+      "seconds": 12.19,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoSeed.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoSeed.olean"
+      ]
+    },
+    "FullQueue.TwoProjectSeed": {
+      "exit_code": 0,
+      "seconds": 11.17,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoProjectSeed.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoProjectSeed.olean"
+      ]
+    },
+    "FullQueue.FourSeedConstruction": {
+      "exit_code": 0,
+      "seconds": 11.0,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FourSeedConstruction.lean",
+        "-o",
+        "Y:/build/FullQueue/FourSeedConstruction.olean"
+      ]
+    },
+    "FullQueue.NoTwoProjectBag": {
+      "exit_code": 0,
+      "seconds": 10.25,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/NoTwoProjectBag.lean",
+        "-o",
+        "Y:/build/FullQueue/NoTwoProjectBag.olean"
+      ]
+    },
+    "FullQueue.NoTwoProjectClique": {
+      "exit_code": 0,
+      "seconds": 9.87,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/NoTwoProjectClique.lean",
+        "-o",
+        "Y:/build/FullQueue/NoTwoProjectClique.olean"
+      ]
+    },
+    "FullQueue.CoreTriangleSeparation": {
+      "exit_code": 0,
+      "seconds": 10.02,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CoreTriangleSeparation.lean",
+        "-o",
+        "Y:/build/FullQueue/CoreTriangleSeparation.olean"
+      ]
+    },
+    "FullQueue.CoreIndependence": {
+      "exit_code": 0,
+      "seconds": 9.44,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CoreIndependence.lean",
+        "-o",
+        "Y:/build/FullQueue/CoreIndependence.olean"
+      ]
+    },
+    "FullQueue.FormalCheckpoint": {
+      "exit_code": 0,
+      "seconds": 10.61,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FormalCheckpoint.lean",
+        "-o",
+        "Y:/build/FullQueue/FormalCheckpoint.olean"
+      ]
+    },
+    "FullQueue.DisjointMissingRule": {
+      "exit_code": 0,
+      "seconds": 11.71,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/DisjointMissingRule.lean",
+        "-o",
+        "Y:/build/FullQueue/DisjointMissingRule.olean"
+      ]
+    },
+    "FullQueue.MiddleMissingRule": {
+      "exit_code": 0,
+      "seconds": 11.89,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MiddleMissingRule.lean",
+        "-o",
+        "Y:/build/FullQueue/MiddleMissingRule.olean"
+      ]
+    },
+    "FullQueue.ForcedMiddleFace": {
+      "exit_code": 0,
+      "seconds": 9.65,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ForcedMiddleFace.lean",
+        "-o",
+        "Y:/build/FullQueue/ForcedMiddleFace.olean"
+      ]
+    },
+    "FullQueue.OrderedCoreQuad": {
+      "exit_code": 0,
+      "seconds": 9.57,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/OrderedCoreQuad.lean",
+        "-o",
+        "Y:/build/FullQueue/OrderedCoreQuad.olean"
+      ]
+    },
+    "FullQueue.ExtremeMissingRule": {
+      "exit_code": 0,
+      "seconds": 9.93,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/ExtremeMissingRule.lean",
+        "-o",
+        "Y:/build/FullQueue/ExtremeMissingRule.olean"
+      ]
+    },
+    "FullQueue.MiddleHeavyPromotion": {
+      "exit_code": 0,
+      "seconds": 10.37,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MiddleHeavyPromotion.lean",
+        "-o",
+        "Y:/build/FullQueue/MiddleHeavyPromotion.olean"
+      ]
+    },
+    "FullQueue.CentralMiddleLeaf": {
+      "exit_code": 0,
+      "seconds": 10.25,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/CentralMiddleLeaf.lean",
+        "-o",
+        "Y:/build/FullQueue/CentralMiddleLeaf.olean"
+      ]
+    },
+    "FullQueue.LeftExit": {
+      "exit_code": 0,
+      "seconds": 10.91,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/LeftExit.lean",
+        "-o",
+        "Y:/build/FullQueue/LeftExit.olean"
+      ]
+    },
+    "FullQueue.TwoSupportExit": {
+      "exit_code": 0,
+      "seconds": 10.12,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/TwoSupportExit.lean",
+        "-o",
+        "Y:/build/FullQueue/TwoSupportExit.olean"
+      ]
+    },
+    "FullQueue.LeftPairHeavy": {
+      "exit_code": 0,
+      "seconds": 10.25,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/LeftPairHeavy.lean",
+        "-o",
+        "Y:/build/FullQueue/LeftPairHeavy.olean"
+      ]
+    },
+    "FullQueue.NoHeavyQuad": {
+      "exit_code": 0,
+      "seconds": 9.75,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/NoHeavyQuad.lean",
+        "-o",
+        "Y:/build/FullQueue/NoHeavyQuad.olean"
+      ]
+    },
+    "FullQueue.PrivateFrameUnit": {
+      "exit_code": 0,
+      "seconds": 9.85,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/PrivateFrameUnit.lean",
+        "-o",
+        "Y:/build/FullQueue/PrivateFrameUnit.olean"
+      ]
+    },
+    "FullQueue.FiveQueueWitness": {
+      "exit_code": 0,
+      "seconds": 9.86,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/FiveQueueWitness.lean",
+        "-o",
+        "Y:/build/FullQueue/FiveQueueWitness.olean"
+      ]
+    },
+    "FullQueue.MainLowerBound": {
+      "exit_code": 0,
+      "seconds": 9.33,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue/MainLowerBound.lean",
+        "-o",
+        "Y:/build/FullQueue/MainLowerBound.olean"
+      ]
+    },
+    "FullQueue": {
+      "exit_code": 0,
+      "seconds": 9.2,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "FullQueue.lean",
+        "-o",
+        "Y:/build/FullQueue.olean"
+      ]
+    },
+    "AxiomAudit": {
+      "exit_code": 0,
+      "seconds": 14.15,
+      "command": [
+        "Z:\\toolchain\\lean-4.19.0-windows\\bin\\lean.exe",
+        "AxiomAudit.lean",
+        "-o",
+        "Y:/build/AxiomAudit.olean"
+      ]
+    }
+  },
+  "lean_version": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "dependency_paths": [
+    "Z:\\Full\\.lake\\packages\\plausible\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\LeanSearchClient\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\importGraph\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\proofwidgets\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\aesop\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\Qq\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\batteries\\.lake\\build\\lib\\lean",
+    "Z:\\Full\\.lake\\packages\\Cli\\.lake\\build\\lib\\lean",
+    "Z:\\vendor\\mathlib4-4.19.0\\.lake\\build\\lib\\lean",
+    "z:\\toolchain\\lean-4.19.0-windows\\lib\\lean"
+  ],
+  "source_hashes": {
+    "QueueAudit.HeavyCells": "df64a432f5abea5d2f1b0baad34b8131514d319c4c9cda29ebb53182ac0a835a",
+    "QueueAudit.IntervalChain": "b6ec63a3aa49d00995503edb89706c576e007c075e625c04c93767c1428f6db5",
+    "QueueAudit.NineNeighbors": "c77b5fa910904fb0c96a57f908820a1392c2297ed83c03f5cd27ab806ab03bbf",
+    "QueueAudit.RainbowInsertion": "edcda79235a74d8bcc613ff4ecb4c2559b0b935e83b03d797768eed32fbcc967",
+    "QueueAudit.TemplateRealization": "cab35e46c3a61a0c2f0a9c784bdf01c717b84719314fc5036b096dc0b0a247c0",
+    "QueueAudit.TrackCore": "df18203b6aea5285598f2dfb8de04b47193d70243128f268a1b85842b4517baf",
+    "QueueAudit": "d0b3ddd738a2cb72b2f9092193972939270ac0f1b9712a6f66597d47d4b67aab",
+    "FullQueue.AnyThirdProject": "62e04ed1a989c6300127b524582f2d7b5ea6d998aae10f97700e731bd6a93eee",
+    "FullQueue.ApexAmplification": "ceb9218534d398d0e169cffce8b9e6366ac81ecf11e55857cf06cbc4f1568642",
+    "FullQueue.BoundedFiveChain": "ee0ce1c73f84ed35123e08e70b6ddfedd38600943ff03e567c13b1e046024b49",
+    "FullQueue.CellWidth": "547d2c2a2c8af820f870445183b041b4b16d779f0a7996ab3e08b031b111a697",
+    "FullQueue.CentralMiddleLeaf": "515b573712e290757a9778ac3c5bb0ac3daa22b893ff4f3f7d7e4a9cc5d1122a",
+    "FullQueue.CliqueHelpers": "cdadb6a3bba97f92cb89efe4e799f7617b242d10cd6516e09f4d0bb4962cfe3e",
+    "FullQueue.CliqueWidth": "7fb98d5ef441f283887917f44b35cf2ead058d402d09524dd0a94b1ddf3bf769",
+    "FullQueue.CloneCoreTwo": "7615c272b18d10e18727feb040a94708f3acd3c2f6517aeb6a9fbebea13ca917",
+    "FullQueue.CloneObstruction": "70012e5a873f477fcc823578315170633a8c6c1eb2219c4a0cd085c483b37b84",
+    "FullQueue.ConeFrame": "6c6ed01e46b77551766ac18cf43c6026f5f3af50ed886a953129dc7f7543994a",
+    "FullQueue.CopiesFrameTwo": "b3d0db403691841314449ea93302113643ad2db27aeb63af5e62fb55c8a706d1",
+    "FullQueue.CoreIndependence": "8bb8ae83f049be1d7a05e1ff892a10a7dd9a1ebdb81b0b3ff47943f91028dca2",
+    "FullQueue.CoreState": "cf445dcfca4f9b200e02299860939805a17bebf6636280149b12274e3b8c2342",
+    "FullQueue.CoreTriangleSeparation": "b35fb3acde700641d9fe21863358a758220b97adbdc0fb58ad7ff31cb9b43741",
+    "FullQueue.CoreTwoConeEmbedding": "6c4156d2901383777cc38e76a4e2ab50640e96197050da25b4553905faacb80c",
+    "FullQueue.DegreeBounds": "633d6c039d51ee694689762eb2a8885110c113b9a6501f8d9054241a474a827a",
+    "FullQueue.DisjointMissingRule": "1dee6a6427bb9eed5d9278af60feb0dc1b1d975aeb437d41f10aa10171e0350c",
+    "FullQueue.DoubleLayerClosure": "079b6a2a9d4458a7261ccb77648fd7c324d2cd73b495cf47304843b13ec8a472",
+    "FullQueue.EarlyDiagonal": "6b2ae7a3c5b88b2d203df12aeb687ab671522db4ed9093454039249896224f09",
+    "FullQueue.EarlyDiagonalRoles": "3fb9ea7f5c9f340dae33b24dd805ff3249123710e2f58a15d4d57ce53d4b3f8e",
+    "FullQueue.ExtensionRule": "0f71e517464ba33b9f4f157f4a27fa2ecd69dca8950d20c3ed8a539fb35c5c6b",
+    "FullQueue.ExtremeMissingRule": "3792515c76fb3059a6e640f4089a3e90f3d5faec53c4054eb771f4bc67171b87",
+    "FullQueue.FanFrame": "30ecccc307b03027e9634cc969d39f37a1fcf08974b05e593a4450c6feff7cb7",
+    "FullQueue.FanLock": "7143bd7ad9b5ff9752d19e7c1445530ae2e6437e2193345b8f6613737016fad0",
+    "FullQueue.FanObstruction": "330706e009b3690f1f742dfc70afe20f43956800752f747b9eb949bcb71e0dd5",
+    "FullQueue.FanPathWidth": "91b136c87098f2857bac4f4eba3d79fa196aecf991809586ed31c51763c5412a",
+    "FullQueue.FiniteRamsey": "fc9f64261180c47c55d51fe7e8c56e82e534f24f729ca9f1a64ed96461d6dbf2",
+    "FullQueue.FiveProjectCost": "69b6d30bba557cb4461248e9c73c4eaa149a8a6a237b7ca0ec581579ccfe21c5",
+    "FullQueue.FiveQueueWitness": "1e5ddc69b1ef14cc22efa2989122cf0a49f0b021039c88ecfe74ca268d402d1d",
+    "FullQueue.ForcedMiddleFace": "d3caa737246d796e17f8912f27357ce70cabe45516a7aa42e1deebb8ebeed439",
+    "FullQueue.FormalCheckpoint": "ef7d5cec704e7900d8f5cde960b85dff996c53682f3df7496a2063a0b0e16d68",
+    "FullQueue.FourSeed": "bf2e1f58c608731795aca17428c3070d870f2e64f49cbfed995742e3c5e69067",
+    "FullQueue.FourSeedConstruction": "ccde6850156f0fb9396923df326c53b84a521105674d3aade656f35c738ed8e4",
+    "FullQueue.FrameCliqueSupport": "c64d8afea26992f735276e0197ca7ca731b241aa951b8f7161190cdb4cf081a0",
+    "FullQueue.FrameDecomposition": "41b5fe3b53a70f30a488e7154adb9a0643016ff36072eadb240413df171edc53",
+    "FullQueue.FrameExtension": "7c545813ffdf86ab8af7eabad9adebb8b1ed998e26ea36e91bc055274cfa74bf",
+    "FullQueue.FrameRelabel": "d1218783d142eb808ee86b7627356400eccb330b9d2ac7755495c127054ea8ae",
+    "FullQueue.FrameSaturation": "eef6609809f79e090270298cb3799df305bb38ec01e0255d13add29d27e6b8d0",
+    "FullQueue.HomogeneousBlocks": "3202a83a578fb7e89ea1f4edf57a46ecafd602a87d08f8dadb2797242f11b695",
+    "FullQueue.HomogeneousExtraction": "e590685e60ea76a0cae13b65a3e05a6b3fdaeb9889cc09316760056920bed0f0",
+    "FullQueue.IncidentCost": "d2e90687538a36ce152123016031d540ab618001a13e5d53d3be145e00ec3019",
+    "FullQueue.IndexedRainbow": "0b326f7373a2db3782bb6bc85924a73d42b6a1e477b2a057d9b9ad6c7f21df01",
+    "FullQueue.InitialRealization": "1a389923a51076dd8daf36e85e248a504cc8116439ee53f34e70a87b6fba6e9f",
+    "FullQueue.Layout": "59e5b36e5f720359a60be65c637ef16fa407f6e9669318285765ada761de8daa",
+    "FullQueue.LeftExit": "56fdb6a2d0c99070d424eb578d8e64be261b25e96c89863d4ccfb2f9c23be839",
+    "FullQueue.LeftPairHeavy": "86e5b9072454f1cf2531ee2da9cb8d228515973970b82a27b733d142fe454bbc",
+    "FullQueue.LockedPath": "0b58e1ab23bd69e2c1db546c6787a97b67c7dac6f20487f8cff19345e00d9a03",
+    "FullQueue.MainLowerBound": "fd3d62071f81a6c144538369275c42dfcad024dbb777052dd970b415e4fd88a1",
+    "FullQueue.MatchingWidth": "692ab97d5a96e9a089927df03e8f011c7b42f08f7c9f5f5295e617e5e4672328",
+    "FullQueue.MiddleHeavyPromotion": "c6d93a2bbe5f62df46c453b23f9d43d8b7dee010a332e67314dfce549c701473",
+    "FullQueue.MiddleMissingRule": "5eee578e9391795bbd564e5e62eca6f9decd1b1347df58f0897f9028f44c334c",
+    "FullQueue.MonochromaticK4": "699134ddae2f781f28bf641708c2b170095965a72bde1d9daa0e14a57f0857ee",
+    "FullQueue.MonochromaticTriangle": "eac678ba294ebee45577fd02b83ea2cde29487be06b49313f4958a82beb0dbd6",
+    "FullQueue.NoHeavyQuad": "a7c2d5ee2af9b63bcb1e1770e01b1d9b0c12a68ae7b2bed06abc8985f36ac610",
+    "FullQueue.NormalizedSample": "a4beecfa0ee8edfbea7fd0743410a2e087b0fd5a12450366d6b0eba272035ddc",
+    "FullQueue.NoTwoProjectBag": "12339fa7f63f82e5b0dec0ba49e908007e4f9b78bb9946dd6e1bf3ccc2adfbe2",
+    "FullQueue.NoTwoProjectClique": "a1761bc5ec4fc48f53e6d98779220e36aebc1aa37f0073e6ff3530c04e38a9f6",
+    "FullQueue.OccurrencePaths": "3e7d7c2aa8d2147870d0974313e9974a9a0fd25beb9f200ab2ab4aee27867179",
+    "FullQueue.OrderedChildren": "fc4020c85b20f3f301926d5fd85ccc8682bf5de9607113af139f2200cfdd08bb",
+    "FullQueue.OrderedCoreQuad": "c94efc87859b6a44105180abb2b5bb89901016a101191caeb08342879898f9c0",
+    "FullQueue.OrderedFamilies": "824520a1848cd53d056d06b0ed5649ba1803099db4b9ca69e61f326f483ab15d",
+    "FullQueue.ParallelFrame": "0fa7e5074f3d7216521fe24902582ea63d994edecfcd9eee7fb80105b9917f62",
+    "FullQueue.ParallelGraph": "c4532157d3d2af57340faee1c1ebaacede84e7c99ecb12e66751a00e8dbae3d3",
+    "FullQueue.ParentDecomposition": "fefa356793b0300b6074587e4acb48cd6f3f1d78fbec36456bcad431a84d0e3c",
+    "FullQueue.ParentFamily": "62592af53257b1a64df1300b6c209b5c9ccd430a7eacf13205dbf29e11c3f3d4",
+    "FullQueue.ParentTree": "e5f65da231aab06cf722e5a7537cf26c4f9cce5e2c2f4641a1f29a47a4ed04e1",
+    "FullQueue.PartialRealization": "4c23654a037f8438e0e1c5e66deeeb625aadbe215aab3505a815811dd005d453",
+    "FullQueue.PrivateAnchor": "12f0626aab8a82ad4f1e63760082db97bb8a547f5a2508b3ac8f3014045bd0ee",
+    "FullQueue.PrivateFrameUnit": "89ec70436c5cc1277fb875e68a781f96efacc2b66b545688a57303bca75cd60a",
+    "FullQueue.PrivateHeight": "8bddd4b24cc6ba10419e2705d67c266d3abefa5714b0a7feb67a876605888bf1",
+    "FullQueue.PrivateRoleFamilies": "f3e652bfc0de308b07037ccc4a4429f537c224ac1675553ccab6c9b063eee017",
+    "FullQueue.PrivateThreeStarter": "5b4d88ebbad322f6073d73402c1faf2211f9bfda67fe286ff725ac90bbde00aa",
+    "FullQueue.PrivateTwoContainer": "53f45f64f569c0f8353bb366fa0b0e9f1a06beba00d04edcd69bc43ce4177a20",
+    "FullQueue.ProjectBoundary": "d554abfd0b3e59dcf08e593901ee6b1d44b219fc548ecfa7c96f29691d5b87b0",
+    "FullQueue.ProjectRule": "7fb46efb509be159d3edf169042eee02e92f9ed32c0a3e666594eae509b812a6",
+    "FullQueue.RainbowColoring": "01320a9c916cced5b7bffcde04e786c3e386e001250d4dbf070892cc7276bb2f",
+    "FullQueue.RankedCopies": "f9930a29d1782cac7f2d835fe82db58644a6114177f96ffd5e656c96c61d3e7e",
+    "FullQueue.Realization": "ec2c81e91017a546d06dc9f01707c4e65c4fe849af45ad8f50fc8ce176595e6c",
+    "FullQueue.ReflectedRainbow": "f22d6f3f046e697868da86fce837b86022a6ce8eb9d864e050e07e710aa5518e",
+    "FullQueue.Reserve": "d13d07081e9c170538d69837aef901f485f1b3073654f74c53e5a145d37bc41b",
+    "FullQueue.ReserveRelabel": "d461efdd03f100810ab640fa592d2ff32795d991f4846b4e89fb2aaa497a4eab",
+    "FullQueue.Restriction": "8fd63eeb0499d66c73b13bafc73049c93c2347e27783ac993ce1d9f64b099dd1",
+    "FullQueue.RootedFrame": "1fd49644daa56f106ee8c7475e004bdf9c58c19b4a9ddabcdf657420775de218",
+    "FullQueue.SampleDirections": "5c5c5ab019e6ef6e92ac24af2b3f2b6009d03198ecfae50f9efad9586b12ba05",
+    "FullQueue.SaturatedExpansion": "a2e99ae1dd9d2f00724a8f53e7038eb79ba57a2bcc35d16910f477d5401b816a",
+    "FullQueue.StarTracks": "3385206af51402df2bacafcf1acc14b56581b603b17a2788027e9741dd4dbc3a",
+    "FullQueue.StayInProject": "b36ea1ff206cb8d1904852cebfcf040059a11e8aa8abf1a3074c11750a9514a2",
+    "FullQueue.StrictCells": "4733ff3703b7c02b837d7cff08d723e4fc597b69caccec613662d0c3e333c988",
+    "FullQueue.StrongReserve": "f9825e1a8b5aa6dc5020260a044bf6b81b426dcfb7660da79ff0590bda9320b1",
+    "FullQueue.StrongReserveRelabel": "bcb9fdaf336e41e1bda6565e4a41eabba32b13b9d433356ab5aa6b1b195b92c2",
+    "FullQueue.ThirdProjectBarrier": "a7c3c1e8800b9912b998b44629859b57586ef20475bae63f83ff4dddcb4b6e6f",
+    "FullQueue.ThreeLayerThird": "81569136c56bda83e5c14fcea8bbe87a3603c8068cacbd18f24f3446a00e3356",
+    "FullQueue.ThreeLayerTrap": "d4aee3e0bb6c541ca165dbc6de9749b8be1ea7a58edb7867a81f703a5592ddcd",
+    "FullQueue.ThreeTrackCore": "862dd8bc3069746b53fcf23777a211140c4f4a9e25fba4286f78a6f2e5736f57",
+    "FullQueue.ThreeTwoColours": "a61047794029cef4cf40742446f2aa02dd0cd8fa5f31a3182589de1218804ac1",
+    "FullQueue.TrackFromWeights": "497d1c9178e406afcb1939b8cae0bd352968aba17a7de859a776bbddd0dd2c24",
+    "FullQueue.TrackLayout": "cbf2fe525a641ad2691a569bd00da70097e393804a5f098e92ebb99c6a03976f",
+    "FullQueue.TreeDecomposition": "efb28683c23ca5858b9230be4b54b92b389717005a29db9c078d9201c1d20efe",
+    "FullQueue.TwoProjectBag": "9426e22a861b6aaa70d5fa8ee685c98ccea543935d5a222adb72b3b56b15928d",
+    "FullQueue.TwoProjectRainbow": "48594970466b185241e197cbdb4c0b654b5023ecbae5878c4051309d9d3ea16a",
+    "FullQueue.TwoProjectRule": "248d80dbcda5b045b9e8f2cbb7afbfe983e759b7009fb407357d63fd8319cab2",
+    "FullQueue.TwoProjectSeed": "63f2aa99532add3624deee3e488ab513a35bb9bbff0a243f56ca5380a6240e88",
+    "FullQueue.TwoQueueFrameObstruction": "a158bbe0576c6018c090d6e3af1b3345105982e674f6c5c82eab3c497514b224",
+    "FullQueue.TwoQueueIndependence": "180962c2d29aee76be017ea86a1ca8cdae1c0ac260f6bb9c59829261b466bd7b",
+    "FullQueue.TwoQueueUnit": "284cde26de43ae60b529bb19445e0d71f74b9b584d9d2dfce78f17ac43f15bba",
+    "FullQueue.TwoSeed": "9a026fcf3554205eb104dba43968970db5f60593a0358791a84477f641537ab9",
+    "FullQueue.TwoSupportExit": "7fa928f5d9642ef6e0407917548df08d1aaa722bcb159f977ebfa4faa0770597",
+    "FullQueue.WeightedChain": "38d027ebdb14196e2ab17c4226abda788b8e3abcd29dd98ac0837f6b52144cd0",
+    "FullQueue": "fc7ea5e2583e5ed9a749781f3df8fe353fdc6ba0cee13f3615589caa44e4a7db",
+    "AxiomAudit": "1cfca20d8bf75c6a6263d07c8d0f5b2adab730e9eee2575ff0c6b51b66b2e5e8"
+  },
+  "prior_manifest_mismatches": [],
+  "source_scan": {
+    "QueueAudit.NineNeighbors": [
+      "axiom"
+    ],
+    "FullQueue.FiniteRamsey": [
+      "axiom"
+    ],
+    "FullQueue.FourSeed": [
+      "axiom"
+    ],
+    "AxiomAudit": [
+      "unsafe",
+      "axiom"
+    ]
+  },
+  "final_trust_zero_exit": 0,
+  "elapsed_seconds": 614.45
+}

@@ -1,0 +1,24 @@
+{
+  "status": "complete",
+  "checked_at_utc": "2026-11-13T15:37:24.734185+00:00",
+  "theorem": "FullQueue.treewidth_queue_lower_bound",
+  "lean_version": "4.19.0",
+  "lean_commit": "6caaee842e94",
+  "mathlib_version": "v4.19.0",
+  "parent_modules": 6,
+  "full_modules": 108,
+  "safe_own_declarations_audited": 2060,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "source_scan": {
+    "files_scanned": 117,
+    "forbidden_source_tokens": []
+  },
+  "verification_log_sha256": "77bea46bb91cede6bfce221880a70c25e7cda34cbc6a6ec5415413f500a87f82",
+  "source_manifest_sha256": "da5dcd9ba67f0b729f802ef5947064ce5daf9d30a370e5e143860cb5eadb8349",
+  "report": "<LOCAL_USER>\\Desktop\\大肥鱼专用\\有界数宽图\\04_审查\\17_新下界完整Lean验证报告.md",
+  "historical_snapshots": "<LOCAL_USER>\\Desktop\\大肥鱼专用\\有界数宽图\\04_审查\\历史快照\\完整Lean验证前_20261113T153724Z"
+}
